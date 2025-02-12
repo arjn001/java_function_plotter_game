@@ -1,11 +1,14 @@
 package buttoninheritance.urlbuttons;
-
+//imporint java.awt
+import java.awt.Desktop;
 import java.io.IOException;
 import java.net.URI;
 import java.net.URISyntaxException;
 
 public class ButtonUtilities {
-    private void openBrowser(String url) {
+
+    //changing open browser to public static class
+    public static void openBrowser(String url) {
         if (Desktop.isDesktopSupported()) {
             try {
                 Desktop.getDesktop().browse(new URI(url));
