@@ -1,9 +1,16 @@
+
 package buttoninheritance.urlbuttons;
+//importing error handler
+
+import buttoninheritance.ErrorHandler; // Import ErrorHandler
+
 //imporint java.awt
 import java.awt.Desktop;
 import java.io.IOException;
 import java.net.URI;
 import java.net.URISyntaxException;
+
+import javax.swing.JOptionPane;
 
 public class ButtonUtilities {
 
@@ -13,10 +20,12 @@ public class ButtonUtilities {
             try {
                 Desktop.getDesktop().browse(new URI(url));
             } catch (IOException | URISyntaxException ex) {
-                ex.printStackTrace(System.out);
+
+                ErrorHandler.showError("Error opening URL: " + url + "\nPlease check the link.", "URL Error");
+               
             }
         } else {
-            System.out.println("Desktop is not supported on this platform.");
+            ErrorHandler.showError("Desktop browsing is not supported on this platform.", "System Error");
         }
     }
 }
