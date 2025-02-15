@@ -7,7 +7,10 @@ import java.util.ArrayList;
 import java.util.List;
 import javax.swing.*;
 
-public class CosineDrawingButton  {
+
+
+//extending ParentDrawingButton to follow SRP and OCP 
+public class CosineDrawingButton extends ParentDrawingButton {
     public CosineDrawingButton(String text){
         super(text);
 
