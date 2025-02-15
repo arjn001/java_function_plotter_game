@@ -17,6 +17,13 @@ public class CosineDrawingButton extends ParentDrawingButton {
     }
 
 
+    //overriding plotGraph() to add the cosine plot     
+    @Override
+    protected void plotter(JFrame plotterFrame){
+        plotterFrame.add(new CosineDrawer());
+    }
+
+
     private static class CosineDrawer extends JPanel implements ActionListener {
         private final Timer timer; // Timer to update the "x" coordinate
         private double angle = 0.0; // Start angle
