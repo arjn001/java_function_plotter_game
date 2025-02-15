@@ -18,7 +18,7 @@ public class ButtonDemo extends JFrame {
         setLayout(new FlowLayout());
 
        // Create buttons
-        ParentURLButton txStateURLButton = new ParentURLButton("TxState","xyz");
+        ParentURLButton txStateURLButton = new ParentURLButton("TxState","https://www.txst.edu/");
         SRPButton srpButton = new SRPButton("SRP","https://www.youtube.com/watch?v=MPp4A4F6rQI&t=359s");
         OCPButton ocpButton = new OCPButton("OCP","https://www.youtube.com/watch?v=j9G-1TF9KkQ");
         SecretsButton secretsButton = new SecretsButton("Secrets","https://www.youtube.com/watch?v=vJQhI8gIsJI");
