@@ -2,6 +2,7 @@ package buttoninheritance;
 
 import buttoninheritance.drawingbuttons.CosineDrawingButton;
 import buttoninheritance.drawingbuttons.ParentDrawingButton;
+import buttoninheritance.drawingbuttons.SineDrawingButton;
 import buttoninheritance.urlbuttons.OCPButton;
 import buttoninheritance.urlbuttons.ParentURLButton;
 import buttoninheritance.urlbuttons.SRPButton;
@@ -26,6 +27,10 @@ public class ButtonDemo extends JFrame {
        //adding cosine plotter button
         ParentDrawingButton cosineButton = new CosineDrawingButton("Cosine Plotter");
 
+        //adding sine plotter here
+        ParentDrawingButton sineButton = new SineDrawingButton("Sine Plotter");
+
+
         // Add buttons to the frame
         add(txStateURLButton);
         add(srpButton);
@@ -33,6 +38,9 @@ public class ButtonDemo extends JFrame {
         add(secretsButton);
         //adding cosine button here too
         add(cosineButton);
+
+        //adding sine plotter button
+        add(sineButton);
     }
 
     public static void main(String[] args) {
