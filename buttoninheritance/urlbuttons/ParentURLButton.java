@@ -22,7 +22,7 @@ public class ParentURLButton extends ButtonUI implements ActionListener{
     
     @Override
     public void actionPerformed(ActionEvent e) {
-        openBrowser(url);
+        ButtonUtilities.openBrowser(url);
     }
 
     protected void reNameButton(String name){
